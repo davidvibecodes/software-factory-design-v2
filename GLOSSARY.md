@@ -116,7 +116,8 @@ _Avoid_: cache, draft
 
 **Ready for human**:
 The outcome for an issue whose work the factory will not finish, handed to a founder.
-_Avoid_: blocked, failed (on its own)
+The outcome is labelled `agent:blocked`.
+_Avoid_: failed (on its own)
 
 **Needs info**:
 The outcome for an issue that is missing its contract or whose text the agent finds unclear, handed back to its author.
