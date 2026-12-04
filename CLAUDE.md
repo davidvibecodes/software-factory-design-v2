@@ -10,7 +10,7 @@ Issues live as GitHub issues in `davidvibecodes/software-factory-design-v2`. See
 
 ### Triage labels
 
-Default canonical labels: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+Default canonical labels: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage.md`.
 
 ### Domain docs
 

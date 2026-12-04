@@ -8,7 +8,7 @@ The locked design for a project-agnostic, continuous software factory for three 
 
 - `GLOSSARY.md`: the factory's terms.
 - `docs/adr/`: short records of decisions that are hard to reverse, surprising and a real trade-off.
-- `docs/factory-spec.md`: the one spec, kept up to date with the decisions. It arrives in the next pull request.
+- `docs/factory-spec.md`: the one spec, kept up to date with the decisions. It arrives with the design-lock pull request.
 - `docs/agents/`: how the skills find this repo's issues, labels and domain docs.
 - `CLAUDE.md`: the agent setup for this repo, and which copy of the glossary and ADRs is authoritative.
 
